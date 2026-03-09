@@ -2,6 +2,18 @@
 
 A simple ComfyUI node development starter template.
 
+## Custom Node Class
+
+Start by defining a node class.
+
+```py
+class MyComfyNode:
+
+    __init__(self):
+        pass
+
+```
+
 ## Input Map
 
 #### Required Inputs
