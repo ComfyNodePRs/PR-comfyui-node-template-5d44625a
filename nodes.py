@@ -22,7 +22,9 @@ class MyComfyNode:
     # node title (visible title)
     TITLE = "My ComfyUI Node"
 
-    # not a trailing comma, is tuple.
+    # not a trailing comma, is tuple
+    # and must be returned as such.
+    # (see execute function)
     RETURN_TYPES = ("STRING",)
     RETURN_NAMES = ("output",)
 
